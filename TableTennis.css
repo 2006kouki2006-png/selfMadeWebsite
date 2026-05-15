@@ -892,7 +892,7 @@ td {
     width: 350px;
     height: 350px;
     text-align: center;
-    margin: 1rem 1rem 1rem 1rem;
+    margin: 3rem 1rem 1rem 1rem;
 }
 
 /* アンチソフトの箇条書き部分 */
@@ -948,7 +948,7 @@ td {
     width: 350px;
     height: 350px;
     text-align: center;
-    margin: 1rem 1rem 1rem 1rem;
+    margin: 3rem 1rem 1rem 1rem;
 }
 
 
@@ -1780,6 +1780,8 @@ td {
     /* ----------ラケット---------- */
     .semi-rackets {
         height: 150px;
+        width: 20%;
+        padding-top: 1rem;
     }
 
     /* ラケットの日本語部分 */
@@ -1877,7 +1879,7 @@ td {
         margin: 1rem auto 7rem auto;
         border-radius: 1rem;
         text-align: justify;
-        width: 27%;
+        width: 22%;
     }
 
     /* シェークハンドの特徴 */
@@ -1943,7 +1945,7 @@ td {
         margin: 1rem auto 7rem auto;
         border-radius: 1rem;
         text-align: justify;
-        width: 31%;
+        width: 28%;
     }
 
     /* ペンホルダーの太字 */
@@ -2422,7 +2424,7 @@ td {
     }
 
     .practice-ball2 {
-        width: 24%;
+        width: 20%;
         height: 370px;
         margin-top: 13rem;
         margin-bottom: 5rem;
